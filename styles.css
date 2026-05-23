@@ -1,0 +1,170 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #EDEDEB;
+    margin: 0;
+    padding: 0;
+    color: #2E2D33;
+}
+
+header {
+    background-color: #2E2D33;
+    color: #EDEDEB;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+    line-height: 1.1;
+}
+
+.contenedor {
+    width: min(90%, 1000px);
+    margin: 30px auto;
+    background-color: #DCD1C5;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 2px 2px 15px rgba(177, 160, 152, 0.4);
+}
+
+.perfil {
+    text-align: center;
+}
+
+.perfil img {
+    width: min(100%, 220px);
+    height: auto;
+    border-radius: 50%;
+    border: 5px solid #BBA18A;
+    display: inline-block;
+}
+
+.perfil h2 {
+    margin-top: 18px;
+    font-size: clamp(1.6rem, 3.2vw, 2.2rem);
+}
+
+.perfil p {
+    margin: 16px auto 0;
+    max-width: 850px;
+}
+
+h2 {
+    color: #2E2D33;
+    margin-bottom: 14px;
+}
+
+p {
+    line-height: 1.7;
+}
+
+.proyectos ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.proyectos li {
+    margin-bottom: 12px;
+}
+
+.proyectos a {
+    color: #2E2D33;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.proyectos a:hover,
+.proyectos a:focus {
+    color: #2E2D33;
+    text-decoration: underline;
+}
+
+.contacto {
+    background-color: #B1A098;
+    padding: 22px;
+    border-radius: 12px;
+    margin-top: 10px;
+}
+
+button {
+    background-color: #2E2D33;
+    color: #EDEDEB;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-size: 1rem;
+}
+
+button:hover,
+button:focus {
+    background-color: #BBA18A;
+    color: #2E2D33;
+}
+
+@media (max-width: 760px) {
+    .contenedor {
+        padding: 22px;
+        margin: 20px auto;
+    }
+
+    header {
+        padding: 24px 16px;
+    }
+
+    .perfil img {
+        width: 140px;
+    }
+
+    .perfil p,
+    .contacto p {
+        font-size: 0.98rem;
+    }
+
+    .proyectos ul {
+        padding-left: 16px;
+    }
+
+    .contacto {
+        padding: 18px;
+    }
+
+    button {
+        width: 100%;
+        max-width: 280px;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .contenedor {
+        width: 100%;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .perfil img {
+        width: 120px;
+    }
+
+    .perfil h2 {
+        font-size: 1.5rem;
+    }
+
+    .proyectos li {
+        margin-bottom: 10px;
+    }
+
+    button {
+        padding: 12px 18px;
+    }
+}
